@@ -9,9 +9,9 @@
         
         <!-- Favicon -->
         <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-        <link rel="icon" type="image/jpeg" href="{{ asset('images/logo_icon.jpg') }}">
-        <link rel="shortcut icon" type="image/jpeg" href="{{ asset('images/logo_icon.jpg') }}">
-        <link rel="apple-touch-icon" href="{{ asset('images/logo_icon.jpg') }}">
+        <link rel="icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+        <link rel="shortcut icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+        <link rel="apple-touch-icon" href="{{ asset('images/cotonouplus_icon.png') }}">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">

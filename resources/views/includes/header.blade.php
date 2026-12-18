@@ -30,7 +30,7 @@
 
         <a href="{{route('articles.index')}}">
 
-            <img src="{{ asset('images/true-logo.png') }}" alt="Logo" class="logo-img">
+            <img src="{{ asset('images/cotonouplus.png') }}" alt="Cotonou+" class="logo-img">
 
         </a>
 
@@ -2050,7 +2050,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                             <button class="account-action favoris" id="btnMesFavoris">
 
-                                <img src="{{asset('images/true-logo.png')}}" alt="">
+                                <img src="{{asset('images/cotonouplus.png')}}" alt="">
 
                             </button>
 

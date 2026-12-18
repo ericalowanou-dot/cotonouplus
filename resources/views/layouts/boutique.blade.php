@@ -8,9 +8,9 @@
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" type="image/png" href="{{ asset('images/true-logo.png') }}">
-    <link rel="shortcut icon" type="image/png" href="{{ asset('images/true-logo.png') }}">
-    <link rel="apple-touch-icon" href="{{ asset('images/true-logo.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="shortcut icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/cotonouplus_icon.png') }}">
     {{-- Bootstrap ou ton CSS principal --}}
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <style>

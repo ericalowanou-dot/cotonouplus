@@ -23,7 +23,7 @@ class ResetPassword extends ResetPasswordNotification
         // URL absolue pour le logo (doit être accessible publiquement)
         $appUrl = config('app.url', url('/'));
         // Utiliser url() pour générer une URL absolue complète
-        $logoUrl = url('/images/true-logo.png');
+        $logoUrl = url('/images/cotonouplus.png');
 
         return (new MailMessage)
             ->subject('Réinitialisation de votre mot de passe - Cotonou+')

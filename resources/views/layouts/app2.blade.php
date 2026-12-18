@@ -11,12 +11,12 @@
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" type="image/jpeg" href="{{ asset('images/logo_icon.jpg') }}">
-    <link rel="shortcut icon" type="image/jpeg" href="{{ asset('images/logo_icon.jpg') }}">
-    <link rel="apple-touch-icon" href="{{ asset('images/logo_icon.jpg') }}">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/logo_icon.jpg') }}">
-    <link rel="icon" type="image/jpeg" sizes="32x32" href="{{ asset('images/logo_icon.jpg') }}">
-    <link rel="icon" type="image/jpeg" sizes="16x16" href="{{ asset('images/logo_icon.jpg') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="shortcut icon" type="image/png" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/cotonouplus_icon.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/cotonouplus_icon.png') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="{{ asset('css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
