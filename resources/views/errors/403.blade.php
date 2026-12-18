@@ -1,6 +1,6 @@
 @extends('layouts.app2')
 
-@section('title', 'Accès refusé - Lome+')
+@section('title', 'Accès refusé - Cotonou+')
 
 @section('content')
 <div class="error-page-container">

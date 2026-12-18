@@ -1,9 +1,9 @@
 @extends('layouts.app2')
 
-@section('title', "Lome+ – Site de vente et achat togolais | Marketplace")
+@section('title', "Cotonou+ – Site de vente et achat béninois | Marketplace")
 
 @section('meta')
-    <meta name="description" content="Lome+ est un site de vente et achat togolais. Marketplace simple, accessible et sécurisée au Togo. Découvrez des milliers d'annonces.">
+    <meta name="description" content="Cotonou+ est un site de vente et achat béninois. Marketplace simple, accessible et sécurisée au Bénin. Découvrez des milliers d'annonces.">
 @endsection
 
 @section('content')

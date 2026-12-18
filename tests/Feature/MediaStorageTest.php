@@ -85,7 +85,7 @@ class MediaStorageTest extends TestCase
         $this->actingAs($user)->patch(route('profile.update'), [
             'name' => 'Ama',
             'email' => $user->email,
-            'telephone' => '+22890000000',
+            'telephone' => '+2290190000000',
             'photo' => UploadedFile::fake()->image('moi2.jpg', 200, 200),
         ])->assertRedirect(route('profile.edit'));
 

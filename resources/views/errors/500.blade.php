@@ -1,6 +1,6 @@
 @extends('layouts.app2')
 
-@section('title', 'Erreur serveur - Lome+')
+@section('title', 'Erreur serveur - Cotonou+')
 
 @section('content')
 <div class="error-page-container">

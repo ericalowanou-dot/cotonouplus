@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Réinitialisation de votre mot de passe - Lome+</title>
+    <title>Réinitialisation de votre mot de passe - Cotonou+</title>
     <style>
         body {
             font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -92,14 +92,14 @@
 <body>
     <div class="email-container">
         <div class="email-header">
-            <img src="{{ $logoUrl }}" alt="Lome+" class="email-logo">
+            <img src="{{ $logoUrl }}" alt="Cotonou+" class="email-logo">
         </div>
         
         <div class="email-body">
             <h1 class="email-title">Bonjour ! 👋</h1>
             
             <div class="email-content">
-                <p>Vous recevez cet email car nous avons reçu une demande de réinitialisation de mot de passe pour votre compte sur <strong>Lome+</strong>.</p>
+                <p>Vous recevez cet email car nous avons reçu une demande de réinitialisation de mot de passe pour votre compte sur <strong>Cotonou+</strong>.</p>
                 
                 <p>Cliquez sur le bouton ci-dessous pour créer un nouveau mot de passe :</p>
             </div>
@@ -126,12 +126,12 @@
         </div>
         
         <div class="email-footer">
-            <p><strong>Lome+</strong> - Votre plateforme de vente et d'achat au Togo</p>
+            <p><strong>Cotonou+</strong> - Votre plateforme de vente et d'achat au Bénin</p>
             <p style="font-size: 12px; color: #999;">
                 Cet email a été envoyé à <strong>{{ $email }}</strong>
             </p>
             <p style="font-size: 12px; color: #999; margin-top: 15px;">
-                © {{ date('Y') }} Lome+. Tous droits réservés.
+                © {{ date('Y') }} Cotonou+. Tous droits réservés.
             </p>
         </div>
     </div>

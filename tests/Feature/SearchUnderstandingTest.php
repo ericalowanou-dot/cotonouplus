@@ -200,12 +200,12 @@ class SearchUnderstandingTest extends TestCase
     {
         $this->ad('Téléphone Tecno');
 
-        $this->get(route('article.search', ['q' => 'je cherche un telefone pas cher à Lomé']))
+        $this->get(route('article.search', ['q' => 'je cherche un telefone pas cher à Cotonou']))
             ->assertOk()
             ->assertSee('Résultats pour')
             ->assertSee('telephone')
             ->assertSee('prix bas')
-            ->assertSee('Lome');
+            ->assertSee('Cotonou');
     }
 
     public function test_page_shows_the_fallback_message(): void

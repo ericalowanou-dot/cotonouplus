@@ -12,7 +12,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 
 /**
- * Conversation de l'utilisateur avec l'équipe Lome+ (messages envoyés et reçus).
+ * Conversation de l'utilisateur avec l'équipe Cotonou+ (messages envoyés et reçus).
  * L'admin répond depuis le backoffice, comme pour le site.
  */
 class MessageController extends Controller

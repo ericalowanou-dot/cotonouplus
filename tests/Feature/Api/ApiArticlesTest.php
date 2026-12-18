@@ -78,15 +78,15 @@ class ApiArticlesTest extends TestCase
 
     public function test_detail_shows_everything_and_counts_the_view(): void
     {
-        $seller = $this->seller(['name' => 'Koffi', 'telephone' => '90000000']);
+        $seller = $this->seller(['name' => 'Koffi', 'telephone' => '0190000000']);
         $article = $this->makeArticle($seller, ['titre' => 'Vélo', 'photo1' => 'articles/b.jpg']);
 
         $this->getJson("/api/v1/articles/{$article->id}")
             ->assertOk()
             ->assertJsonPath('data.description', 'Très bon état, vendu avec chargeur et boîte.')
             ->assertJsonCount(2, 'data.photos')
-            ->assertJsonPath('data.vendeur.telephone', '90000000')
-            ->assertJsonPath('data.vendeur.whatsapp_url', 'https://wa.me/22890000000')
+            ->assertJsonPath('data.vendeur.telephone', '0190000000')
+            ->assertJsonPath('data.vendeur.whatsapp_url', 'https://wa.me/2290190000000')
             ->assertJsonPath('data.comments_count', 0);
 
         $this->assertDatabaseHas('stat_visites', ['type' => 'article', 'article_id' => $article->id]);

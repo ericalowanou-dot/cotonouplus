@@ -35,7 +35,7 @@
                 <i class="bi bi-box-arrow-in-right"></i>
             </div>
             <div class="login-pro__headline">
-                <h2>Bienvenue sur Lome+</h2>
+                <h2>Bienvenue sur Cotonou+</h2>
                 <p>Connecte-toi pour gérer tes annonces, suivre tes conversations et découvrir les nouveautés.</p>
             </div>
         </div>
@@ -101,7 +101,7 @@
         </form>
 
         <div class="login-pro__footer">
-            <p>Pas encore de compte ? <a href="{{ route('register') }}">Créer un compte Lome+</a></p>
+            <p>Pas encore de compte ? <a href="{{ route('register') }}">Créer un compte Cotonou+</a></p>
         </div>
     </div>
 @endsection

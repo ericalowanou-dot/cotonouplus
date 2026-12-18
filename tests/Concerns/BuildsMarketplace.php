@@ -69,7 +69,7 @@ trait BuildsMarketplace
 
     protected function seller(array $attributes = []): User
     {
-        return User::factory()->create($attributes + ['role' => 'user', 'telephone' => '+22890000000']);
+        return User::factory()->create($attributes + ['role' => 'user', 'telephone' => '+2290190000000']);
     }
 
     protected function uploadExists(?string $path): bool

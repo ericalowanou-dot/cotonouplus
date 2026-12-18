@@ -1,6 +1,6 @@
 @extends('layouts.app2')
 
-@section('title', 'Page introuvable - Lome+')
+@section('title', 'Page introuvable - Cotonou+')
 
 @section('content')
 <div class="error-page-container">

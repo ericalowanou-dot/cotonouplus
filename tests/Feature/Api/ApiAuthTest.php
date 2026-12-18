@@ -29,8 +29,8 @@ class ApiAuthTest extends TestCase
             'name' => 'Kofi',
             'email' => 'kofi@example.com',
             'password' => 'secret1',
-            'telephone' => '+22890000000',
-            'whatsapp' => '+22890000000',
+            'telephone' => '+2290190000000',
+            'whatsapp' => '+2290190000000',
             'device_name' => 'Pixel 7',
         ])->assertCreated()
             ->assertJsonPath('token_type', 'Bearer')
@@ -38,7 +38,7 @@ class ApiAuthTest extends TestCase
             ->assertJsonPath('user.coins', 0);
 
         $user = User::where('email', 'kofi@example.com')->sole();
-        $this->assertSame('+22890000000', $user->telephone);
+        $this->assertSame('+2290190000000', $user->telephone);
         $this->assertSame('Pixel 7', $user->tokens()->sole()->name);
         $this->assertDatabaseHas('admin_notifications', ['type' => 'user_registered']);
 

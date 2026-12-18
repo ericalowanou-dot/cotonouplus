@@ -8,7 +8,7 @@
             <div class="spinner-ring spinner-ring-2"></div>
             <div class="spinner-ring spinner-ring-3"></div>
             <!-- Logo au centre -->
-            <img src="{{ asset('images/true-logo.png') }}" alt="Lome+" class="loader-logo" onerror="this.style.display='none';">
+            <img src="{{ asset('images/true-logo.png') }}" alt="Cotonou+" class="loader-logo" onerror="this.style.display='none';">
         </div>
         
         <!-- Texte -->

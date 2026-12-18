@@ -169,7 +169,7 @@ class AdminMailNotificationTest extends TestCase
             heading: 'Titre',
             details: ['Vendeur' => '<b>Koffi</b>'],
             bodyText: "Ligne 1\n<script>x</script>",
-            actionUrl: 'https://www.lomeplus.com/admin',
+            actionUrl: 'https://www.cotonouplus.com/admin',
             actionLabel: 'Ouvrir',
         );
 

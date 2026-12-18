@@ -2,7 +2,7 @@
 
 
 
-@section('title', $article->titre . ' - LOME+')
+@section('title', $article->titre . ' - COTONOU+')
 
 
 
@@ -29,7 +29,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
-    <meta property="og:site_name" content="LOME+">
+    <meta property="og:site_name" content="COTONOU+">
 
     <meta property="og:locale" content="fr_FR">
 
@@ -59,7 +59,7 @@
 
     // Message pré-rédigé pour WhatsApp (contact vendeur)
 
-    $whatsappMessage = "Bonjour, je suis intéressé(e) par votre article \"" . $article->titre . "\" à " . number_format($article->prix_ht, 0, ',', ' ') . " FCFA sur LOME+. Est-il toujours disponible ?\n\n" . url()->current();
+    $whatsappMessage = "Bonjour, je suis intéressé(e) par votre article \"" . $article->titre . "\" à " . number_format($article->prix_ht, 0, ',', ' ') . " FCFA sur COTONOU+. Est-il toujours disponible ?\n\n" . url()->current();
 
     $whatsappMessageEncoded = urlencode($whatsappMessage);
 
@@ -67,7 +67,7 @@
 
     // Message pour le partage
 
-    $shareMessage = "Découvrez cet article sur LOME+ : " . $article->titre . " à " . number_format($article->prix_ht, 0, ',', ' ') . " FCFA\n";
+    $shareMessage = "Découvrez cet article sur COTONOU+ : " . $article->titre . " à " . number_format($article->prix_ht, 0, ',', ' ') . " FCFA\n";
 
     $shareMessageEncoded = urlencode($shareMessage . url()->current());
 
@@ -181,7 +181,7 @@
 
             "@type": "Brand",
 
-            "name": "LOME+"
+            "name": "COTONOU+"
 
         }
 

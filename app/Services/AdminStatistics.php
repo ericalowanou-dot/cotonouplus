@@ -252,7 +252,7 @@ class AdminStatistics
     }
 
     /**
-     * Libellé lisible des filtres actifs, ex. « Kara · Électronique › Téléphones ».
+     * Libellé lisible des filtres actifs, ex. « Parakou · Électronique › Téléphones ».
      */
     public function filterLabel(): ?string
     {
@@ -990,7 +990,7 @@ class AdminStatistics
             ->groupBy('articles.lieu')
             ->get();
 
-        // Fusionne « Lomé », « lome », « LOMÉ »… sous une même ville
+        // Fusionne « Cotonou », « cotonou », « COTONOU »… sous une même ville
         $villes = [];
         foreach ($rows as $row) {
             $label = trim((string) $row->lieu);

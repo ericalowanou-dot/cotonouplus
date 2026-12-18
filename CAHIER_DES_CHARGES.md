@@ -1,22 +1,22 @@
-# CAHIER DES CHARGES - LOME+ MARKETPLACE
+# CAHIER DES CHARGES - COTONOU+ MARKETPLACE
 
 **Date de création :** 20 Février 2026  
 **Version :** 1.0  
-**Projet :** Plateforme Marketplace Locale pour le Togo
+**Projet :** Plateforme Marketplace Locale pour le Bénin
 
 ---
 
 ## 1. PRÉSENTATION DU PROJET
 
 ### 1.1 Contexte
-Lome+ est une plateforme marketplace locale conçue pour faciliter la vente et l'achat de produits au Togo. La plateforme vise à créer un marché en ligne accessible, simple et efficace qui connecte les vendeurs et les acheteurs dans une zone géographique restreinte, permettant des transactions rapides et sécurisées.
+Cotonou+ est une plateforme marketplace locale conçue pour faciliter la vente et l'achat de produits au Bénin. La plateforme vise à créer un marché en ligne accessible, simple et efficace qui connecte les vendeurs et les acheteurs dans une zone géographique restreinte, permettant des transactions rapides et sécurisées.
 
 ### 1.2 Objectifs
-- **Objectif principal :** Créer une marketplace locale permettant aux utilisateurs de vendre et d'acheter des produits facilement au Togo
+- **Objectif principal :** Créer une marketplace locale permettant aux utilisateurs de vendre et d'acheter des produits facilement au Bénin
 - **Objectifs secondaires :**
   - Faciliter les transactions locales entre vendeurs et acheteurs
   - Offrir une interface simple et intuitive accessible à tous
-  - Promouvoir le commerce local togolais
+  - Promouvoir le commerce local béninois
   - Assurer la modération et la sécurité des transactions
   - Générer des revenus via le système de boost et de certification
 
@@ -36,7 +36,7 @@ Le projet couvre le développement d'une application web complète avec :
 ### 2.1 Structure fonctionnelle
 
 ```
-LOME+ MARKETPLACE
+COTONOU+ MARKETPLACE
 │
 ├── ESPACE PUBLIC
 │   ├── Page d'accueil (liste des articles)

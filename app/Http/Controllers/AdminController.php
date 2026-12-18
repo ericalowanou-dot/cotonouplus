@@ -185,17 +185,17 @@ class AdminController extends Controller
 
         $body = "Bonjour {$user->name},\n\n"
             . "🎉 Bonne nouvelle !\n\n"
-            . "LomePlus a le plaisir de vous offrir le badge « Boutique certifiée » "
+            . "CotonouPlus a le plaisir de vous offrir le badge « Boutique certifiée » "
             . "en reconnaissance de votre sérieux et de la qualité de votre présence sur la plateforme.\n\n"
             . "Votre certification est valable du {$fromLabel} au {$untilLabel}.\n\n"
             . "Durant cette période, votre boutique bénéficie d'une visibilité renforcée auprès des acheteurs, "
             . "qui pourront facilement identifier que vous êtes un vendeur de confiance.\n\n"
-            . "Continuez comme ça — et merci de faire partie de la communauté LomePlus !\n\n"
-            . "L'équipe LomePlus";
+            . "Continuez comme ça — et merci de faire partie de la communauté CotonouPlus !\n\n"
+            . "L'équipe CotonouPlus";
 
         $message = Message::create([
             'sender_id' => $request->user()->id,
-            'subject' => '🎉 Votre boutique est certifiée par LomePlus !',
+            'subject' => '🎉 Votre boutique est certifiée par CotonouPlus !',
             'body' => $body,
             'is_group_message' => false,
             'parent_message_id' => null,

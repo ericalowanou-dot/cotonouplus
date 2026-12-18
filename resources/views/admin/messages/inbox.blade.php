@@ -143,7 +143,7 @@
                                                     $phone = $message->sender->whatsapp ?? $message->sender->telephone;
                                                     $whatsappMsg = urlencode("Bonjour " . $message->sender->name . ", je vous réponds concernant : " . ($message->subject ?: 'votre message'));
                                                     $digits = preg_replace('/\D/', '', $phone);
-                                                    $digits = (str_starts_with($digits, '0') ? '228' : '') . ltrim($digits, '0');
+                                                    $digits = str_starts_with($digits, '00') ? substr($digits, 2) : (str_starts_with($digits, '229') ? $digits : '229' . $digits);
                                                 @endphp
                                                 @if(strlen($digits) >= 8)
                                                     <a href="https://wa.me/{{ $digits }}?text={{ $whatsappMsg }}" target="_blank" rel="noopener" class="btn btn-success" title="Contacter par WhatsApp">

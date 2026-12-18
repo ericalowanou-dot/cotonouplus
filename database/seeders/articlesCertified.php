@@ -90,7 +90,7 @@ class articlesCertified extends Seeder
             [
                 'sous_categorie_id' => 7,
                 'user_id' => 6, 
-                'titre' => 'appartement à lome, Togo',
+                'titre' => 'appartement à Cotonou, Bénin',
                 'photo' => 'appartement.jpg',
                 'photo1' => null,  // Assigné à null
                 'photo2' => null,  // Assigné à null

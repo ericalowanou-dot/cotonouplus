@@ -63,7 +63,7 @@ class ContactTrackingTest extends TestCase
 
     public function test_contact_buttons_carry_tracking_attributes(): void
     {
-        $seller = $this->makeUser(['telephone' => '+22890000000', 'whatsapp' => '+22890000000']);
+        $seller = $this->makeUser(['telephone' => '+2290190000000', 'whatsapp' => '+2290190000000']);
         $article = $this->makeArticle($seller);
 
         $this->get($article->url())
@@ -205,7 +205,7 @@ class ContactTrackingTest extends TestCase
         $ama = $this->makeUser(['name' => 'Ama Doe']);
         $iphone = $this->makeArticle($kossi);
         $velo = $this->makeArticle($ama, ['titre' => 'Vélo de course', 'lieu' => 'Kara']);
-        $afi = $this->makeUser(['name' => 'Afi Acheteuse', 'telephone' => '+22891112233']);
+        $afi = $this->makeUser(['name' => 'Afi Acheteuse', 'telephone' => '+2290191112233']);
 
         $this->actingAs($afi)->clic(['canal' => 'whatsapp', 'vendeur_id' => $kossi->id, 'article_id' => $iphone->id]);
         $this->actingAs($afi)->clic(['canal' => 'appel', 'vendeur_id' => $ama->id, 'article_id' => $velo->id]);
@@ -256,7 +256,7 @@ class ContactTrackingTest extends TestCase
         $journal = fn (array $q = []) => $this->get(route('admin.statistics.details', ['type' => 'contacts', 'periode' => '7j'] + $q))->assertOk();
 
         $this->assertSame(3, $journal()->viewData('detail')['total']);
-        $journal()->assertSee('Afi Acheteuse')->assertSee('+22891112233')->assertSee('Yao Mobile')->assertSee('Sa boutique')->assertSee('Appli mobile');
+        $journal()->assertSee('Afi Acheteuse')->assertSee('+2290191112233')->assertSee('Yao Mobile')->assertSee('Sa boutique')->assertSee('Appli mobile');
 
         $this->assertSame(2, $journal(['canal' => 'appel'])->viewData('detail')['total']);
         $this->assertSame(1, $journal(['origine' => 'appli'])->viewData('detail')['total']);

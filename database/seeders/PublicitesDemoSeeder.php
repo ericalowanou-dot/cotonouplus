@@ -11,30 +11,30 @@ class PublicitesDemoSeeder extends Seeder
     {
         $demos = [
             [
-                'titre' => 'Demo Promo Flash LOME+',
+                'titre' => 'Demo Promo Flash COTONOU+',
                 'image' => 'media/spotlight/demo/pub1.svg',
-                'lien_url' => 'https://lomeplus.com',
+                'lien_url' => 'https://cotonouplus.com',
                 'ordre' => 1,
                 'notes' => 'Publicité de démonstration 1',
             ],
             [
                 'titre' => 'Demo Boutique Ouverture',
                 'image' => 'media/spotlight/demo/pub2.svg',
-                'lien_url' => 'https://lomeplus.com',
+                'lien_url' => 'https://cotonouplus.com',
                 'ordre' => 2,
                 'notes' => 'Publicité de démonstration 2',
             ],
             [
                 'titre' => 'Demo Électronique -30%',
                 'image' => 'media/spotlight/demo/pub3.svg',
-                'lien_url' => 'https://lomeplus.com',
+                'lien_url' => 'https://cotonouplus.com',
                 'ordre' => 3,
                 'notes' => 'Publicité de démonstration 3',
             ],
             [
                 'titre' => 'Demo Mode & Style',
                 'image' => 'media/spotlight/demo/pub4.svg',
-                'lien_url' => 'https://lomeplus.com',
+                'lien_url' => 'https://cotonouplus.com',
                 'ordre' => 4,
                 'notes' => 'Publicité de démonstration 4',
             ],
@@ -61,7 +61,7 @@ class PublicitesDemoSeeder extends Seeder
 
         Publicite::updateOrCreate(
             [
-                'titre' => 'Demo Popup Boost LOME+',
+                'titre' => 'Demo Popup Boost COTONOU+',
                 'position' => 'popup',
             ],
             [

@@ -4,9 +4,9 @@
         <div class="footer-main">
             <!-- Colonne 1: À propos -->
             <div class="footer-column">
-                <h3 class="footer-title">À propos de Lome+</h3>
+                <h3 class="footer-title">À propos de Cotonou+</h3>
                 <p class="footer-description">
-                    Lome+ est une marketplace locale qui facilite la vente et l'achat au Togo. 
+                    Cotonou+ est une marketplace locale qui facilite la vente et l'achat au Bénin. 
                     Une plateforme simple, accessible et sécurisée pour tous.
                 </p>
             </div>
@@ -79,7 +79,7 @@
                 </a>
             </div>
             <div class="legal-info">
-                <p>&copy; {{ date('Y') }} <strong>Lome+</strong>. Tous droits réservés.</p>
+                <p>&copy; {{ date('Y') }} <strong>Cotonou+</strong>. Tous droits réservés.</p>
                 <div class="legal-details">
                     {{-- <span>Raison sociale : <strong>[RAISON_SOCIALE]</strong></span>
                     <span>•</span> --}}

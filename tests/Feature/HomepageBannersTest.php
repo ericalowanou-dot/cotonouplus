@@ -8,7 +8,7 @@ use Tests\Concerns\BuildsMarketplace;
 use Tests\TestCase;
 
 /**
- * Carrousel « À la une » au-dessus des annonces (style new.lomeplus.com).
+ * Carrousel « À la une » au-dessus des annonces (style new.cotonouplus.com).
  */
 class HomepageBannersTest extends TestCase
 {

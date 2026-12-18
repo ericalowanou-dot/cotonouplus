@@ -4,7 +4,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
-    <title>@yield('title', 'Lome+')</title>
+    <title>@yield('title', 'Cotonou+')</title>
     
     <!-- Meta tags Open Graph pour le partage -->
     @yield('meta')
@@ -120,8 +120,8 @@
         <meta property="og:image:height" content="630">
         <meta property="og:url" content="{{ $pageUrl }}">
         <meta property="og:type" content="article">
-        <meta property="og:site_name" content="Lome Plus">
-        <meta property="article:author" content="{{ $article->user->name ?? 'Lome Plus' }}">
+        <meta property="og:site_name" content="Cotonou Plus">
+        <meta property="article:author" content="{{ $article->user->name ?? 'Cotonou Plus' }}">
 
         <!-- Twitter Card -->
         <meta name="twitter:card" content="summary_large_image">
@@ -133,15 +133,15 @@
         <!-- WhatsApp et autres réseaux sociaux -->
         <meta name="description" content="{{ Str::limit(strip_tags($article->description), 200) }}">
         @else
-        <meta property="og:title" content="Lome+ – Site de vente et achat togolais | Marketplace">
-        <meta property="og:description" content="Lome+ est une marketplace de vente et d'achat au Togo. Simple, accessible et sécurisé.">
+        <meta property="og:title" content="Cotonou+ – Site de vente et achat béninois | Marketplace">
+        <meta property="og:description" content="Cotonou+ est une marketplace de vente et d'achat au Bénin. Simple, accessible et sécurisé.">
         <meta property="og:url" content="{{ Request::url() }}">
         <meta property="og:type" content="website">
 
         <!-- Twitter Card -->
         <meta name="twitter:card" content="summary">
-        <meta name="twitter:title" content="Lome+ – Site de vente et achat togolais | Marketplace">
-        <meta name="twitter:description" content="Lome+ est une marketplace de vente et d'achat au Togo. Simple, accessible et sécurisé.">
+        <meta name="twitter:title" content="Cotonou+ – Site de vente et achat béninois | Marketplace">
+        <meta name="twitter:description" content="Cotonou+ est une marketplace de vente et d'achat au Bénin. Simple, accessible et sécurisé.">
         @endif
 
 

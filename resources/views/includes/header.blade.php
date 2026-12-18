@@ -3392,7 +3392,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             <h3>Recharger mes coins</h3>
 
-            <p class="header-subtitle">Transmettez votre demande à l'équipe Lome+.</p>
+            <p class="header-subtitle">Transmettez votre demande à l'équipe Cotonou+.</p>
 
         </div>
 
@@ -5469,7 +5469,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const lines = [
 
-                'Bonjour équipe Lome+,',
+                'Bonjour équipe Cotonou+,',
 
                 `Je souhaite recharger ${formatAmount(amount)} coin${amount > 1 ? 's' : ''}.`,
 

@@ -36,7 +36,7 @@
             </div>
             <div class="register-pro__headline">
                 <h2>Créer mon compte</h2>
-                <p>Rejoins la communauté Lome+ et publie tes annonces en toute confiance.</p>
+                <p>Rejoins la communauté Cotonou+ et publie tes annonces en toute confiance.</p>
             </div>
         </div>
 
@@ -267,14 +267,14 @@
                 utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/utils.js",
                 separateDialCode: true,
                 initialCountry: "auto",
-                preferredCountries: ["TG", "FR", "BJ", "GH", "CI"],
+                preferredCountries: ["BJ", "FR", "TG", "NG", "CI"],
                 formatOnDisplay: true,
                 autoPlaceholder: "aggressive",
                 geoIpLookup: callback => {
                     fetch("https://ipapi.co/json")
                         .then(res => res.json())
-                        .then(data => callback(data && data.country_code ? data.country_code : "TG"))
-                        .catch(() => callback("TG"));
+                        .then(data => callback(data && data.country_code ? data.country_code : "BJ"))
+                        .catch(() => callback("BJ"));
                 }
             };
 
@@ -296,26 +296,26 @@
             const phoneIti = initIntlTelInput(phoneInput);
             const whatsappIti = initIntlTelInput(whatsappInput);
 
-            // La bibliothèque intl-tel-input 17 date de 2021 : pour le Togo elle ne connaît que
-            // les mobiles 70, 79, 90-93 et 96-99, et refuse donc les 71-78, 94, 95 qui existent.
-            // Pour le Togo on applique le plan de numérotation : 8 chiffres commençant par 2, 7 ou 9.
-            const togoNationalDigits = (itiInstance, input) => {
+            // La bibliothèque intl-tel-input 17 date de 2021 : pour le Bénin elle ne connaît que
+            // l'ancien format à 8 chiffres. Depuis novembre 2024, les numéros béninois ont
+            // 10 chiffres et commencent par 01 : on applique donc ce plan de numérotation.
+            const beninNationalDigits = (itiInstance, input) => {
                 if (!itiInstance || !input) return null;
-                if (itiInstance.getSelectedCountryData().iso2 !== 'tg') return null;
+                if (itiInstance.getSelectedCountryData().iso2 !== 'bj') return null;
 
                 let digits = input.value.replace(/\D/g, '');
-                if (digits.startsWith('00228')) digits = digits.slice(5);
-                else if (digits.startsWith('228') && digits.length === 11) digits = digits.slice(3);
+                if (digits.startsWith('00229')) digits = digits.slice(5);
+                else if (digits.startsWith('229') && digits.length === 13) digits = digits.slice(3);
 
                 return digits;
             };
 
-            const isTogoNumberValid = (digits) => /^[279]\d{7}$/.test(digits);
+            const isBeninNumberValid = (digits) => /^01\d{8}$/.test(digits);
 
             const getFullNumber = (itiInstance, input) => {
-                const togoDigits = togoNationalDigits(itiInstance, input);
-                if (togoDigits !== null && isTogoNumberValid(togoDigits)) {
-                    return '+228' + togoDigits;
+                const beninDigits = beninNationalDigits(itiInstance, input);
+                if (beninDigits !== null && isBeninNumberValid(beninDigits)) {
+                    return '+229' + beninDigits;
                 }
                 return itiInstance.getNumber();
             };
@@ -340,9 +340,9 @@
                     return false;
                 }
 
-                const togoDigits = togoNationalDigits(itiInstance, input);
-                const isValid = togoDigits !== null
-                    ? isTogoNumberValid(togoDigits)
+                const beninDigits = beninNationalDigits(itiInstance, input);
+                const isValid = beninDigits !== null
+                    ? isBeninNumberValid(beninDigits)
                     : itiInstance.isValidNumber();
                 input.classList.toggle('valid', isValid);
                 input.classList.toggle('invalid', !isValid);

@@ -85,7 +85,7 @@ class ApiAccountAndSupportTest extends TestCase
         $this->getJson('/api/v1/messages')
             ->assertJsonCount(2, 'data')
             ->assertJsonPath('data.0.contenu', 'Elle est débloquée.')
-            ->assertJsonPath('data.0.expediteur.nom', 'Équipe Lome+')
+            ->assertJsonPath('data.0.expediteur.nom', 'Équipe Cotonou+')
             ->assertJsonPath('data.0.lu', false);
 
         $this->getJson("/api/v1/messages/{$reply->id}")->assertOk()->assertJsonPath('data.lu', true);
@@ -115,7 +115,7 @@ class ApiAccountAndSupportTest extends TestCase
 
         $this->post('/api/v1/me', [
             'name' => 'Ama K.',
-            'whatsapp' => '+22891111111',
+            'whatsapp' => '+2290191111111',
             'photo' => UploadedFile::fake()->image('moi.jpg', 200, 200),
             'email' => 'pirate@example.com',
             'coins' => 9999,
@@ -123,7 +123,7 @@ class ApiAccountAndSupportTest extends TestCase
         ], ['Accept' => 'application/json'])
             ->assertOk()
             ->assertJsonPath('data.nom', 'Ama K.')
-            ->assertJsonPath('data.whatsapp', '+22891111111');
+            ->assertJsonPath('data.whatsapp', '+2290191111111');
 
         $user->refresh();
         $this->assertTrue($this->uploadExists($user->photo_profil));

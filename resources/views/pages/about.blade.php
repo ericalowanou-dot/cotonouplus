@@ -1,14 +1,14 @@
 @extends('layouts.app2')
 
-@section('title', 'À propos de nous - Lome+')
+@section('title', 'À propos de nous - Cotonou+')
 
 @section('content')
 <div class="about-page-container">
     <!-- Hero Section -->
     <div class="about-hero">
         <div class="container">
-            <h1 class="about-hero-title">À propos de <span class="orange-text">Lome+</span></h1>
-            <p class="about-hero-subtitle">Votre marketplace locale de confiance au Togo</p>
+            <h1 class="about-hero-title">À propos de <span class="orange-text">Cotonou+</span></h1>
+            <p class="about-hero-subtitle">Votre marketplace locale de confiance au Bénin</p>
         </div>
     </div>
 
@@ -20,12 +20,12 @@
             </div>
             <h2 class="section-title">Notre Mission</h2>
             <p class="section-text">
-                Lome+ est une plateforme marketplace conçue pour <strong>faciliter l'utilisation et la vente au Togo</strong>. 
+                Cotonou+ est une plateforme marketplace conçue pour <strong>faciliter l'utilisation et la vente au Bénin</strong>. 
                 Notre objectif est de créer un marché en ligne accessible, simple et efficace qui connecte les vendeurs et les acheteurs 
                 dans une zone locale restreinte, permettant des transactions rapides et sécurisées.
             </p>
             <p class="section-text">
-                Que vous souhaitiez vendre vos articles ou trouver ce dont vous avez besoin, Lome+ vous offre une expérience 
+                Que vous souhaitiez vendre vos articles ou trouver ce dont vous avez besoin, Cotonou+ vous offre une expérience 
                 fluide et intuitive pour faciliter vos transactions quotidiennes.
             </p>
         </section>
@@ -60,7 +60,7 @@
                         <i class="bi bi-people-fill" aria-hidden="true"></i>
                     </div>
                     <h3 class="value-title">Économie Locale</h3>
-                    <p class="value-text">Nous soutenons les commerçants togolais et favorisons l'économie locale.</p>
+                    <p class="value-text">Nous soutenons les commerçants béninois et favorisons l'économie locale.</p>
                 </div>
             </div>
         </section>
@@ -121,10 +121,10 @@
                 </div>
                 <div class="team-info">
                     <h3 class="team-name">Kodjo prince awu</h3>
-                    <p class="team-role">Fondateur & Équipe Lome+</p>
+                    <p class="team-role">Fondateur & Équipe Cotonou+</p>
                     <p class="team-description">
-                        Lome+ a été créé par <strong>Kodjo prince awu</strong> avec le soutien d'une équipe passionnée. 
-                        Notre mission est de démocratiser le commerce en ligne au Togo en offrant une plateforme 
+                        Cotonou+ a été créé par <strong>Kodjo prince awu</strong> avec le soutien d'une équipe passionnée. 
+                        Notre mission est de démocratiser le commerce en ligne au Bénin en offrant une plateforme 
                         accessible, sécurisée et efficace pour tous.
                     </p>
                     <p class="team-description">
@@ -174,7 +174,7 @@
         <!-- Call to Action -->
         <div class="about-cta">
             <h2 class="cta-title">Prêt à commencer ?</h2>
-            <p class="cta-text">Rejoignez Lome+ dès aujourd'hui et découvrez une nouvelle façon de vendre et d'acheter au Togo.</p>
+            <p class="cta-text">Rejoignez Cotonou+ dès aujourd'hui et découvrez une nouvelle façon de vendre et d'acheter au Bénin.</p>
             <div class="cta-buttons">
                 <a href="{{ route('articles.index') }}" class="btn-cta-primary">
                     <span>Découvrir les articles</span>

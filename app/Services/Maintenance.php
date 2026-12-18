@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\Schema;
 /**
  * Petits nettoyages qui évitent que la base et le disque grossissent sans fin.
  * Sans tâche cron : lancés une fois par jour à la première visite d'un admin,
- * ou à la main avec « php artisan lomeplus:nettoyer ».
+ * ou à la main avec « php artisan cotonouplus:nettoyer ».
  */
 class Maintenance
 {
@@ -28,7 +28,7 @@ class Maintenance
     public static function runDailyIfDue(): void
     {
         try {
-            if (! Cache::add('lomeplus:maintenance-quotidienne', now()->toIso8601String(), now()->addDay())) {
+            if (! Cache::add('cotonouplus:maintenance-quotidienne', now()->toIso8601String(), now()->addDay())) {
                 return;
             }
         } catch (\Throwable $e) {

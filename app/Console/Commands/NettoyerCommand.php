@@ -7,7 +7,7 @@ use Illuminate\Console\Command;
 
 class NettoyerCommand extends Command
 {
-    protected $signature = 'lomeplus:nettoyer';
+    protected $signature = 'cotonouplus:nettoyer';
 
     protected $description = 'Supprime les sessions de visiteurs non connectés inactifs depuis plus de 2 jours et le cache expiré';
 

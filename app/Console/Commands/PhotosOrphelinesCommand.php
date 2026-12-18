@@ -7,7 +7,7 @@ use Illuminate\Console\Command;
 
 class PhotosOrphelinesCommand extends Command
 {
-    protected $signature = 'lomeplus:photos-orphelines
+    protected $signature = 'cotonouplus:photos-orphelines
                             {--deplacer : Déplacer les photos orphelines dans storage/app/photos-orphelines (rien n\'est effacé)}
                             {--force : Ne pas demander de confirmation}';
 
@@ -36,7 +36,7 @@ class PhotosOrphelinesCommand extends Command
 
         if (! $this->option('deplacer')) {
             $this->newLine();
-            $this->info('Rien n\'a été modifié. Pour les mettre de côté : php artisan lomeplus:photos-orphelines --deplacer');
+            $this->info('Rien n\'a été modifié. Pour les mettre de côté : php artisan cotonouplus:photos-orphelines --deplacer');
 
             return self::SUCCESS;
         }

@@ -1,4 +1,4 @@
-# Configuration Email pour Lome+
+# Configuration Email pour Cotonou+
 
 ## Configuration à ajouter dans le fichier `.env` sur le serveur
 
@@ -13,7 +13,7 @@ MAIL_USERNAME=since@lomeplus.com
 MAIL_PASSWORD=votre-mot-de-passe-du-compte-email
 MAIL_ENCRYPTION=tls
 MAIL_FROM_ADDRESS="since@lomeplus.com"
-MAIL_FROM_NAME="Lome+"
+MAIL_FROM_NAME="Cotonou+"
 ```
 
 ## Paramètres LWS Panel (selon votre panneau)

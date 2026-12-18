@@ -1,4 +1,4 @@
-# API de l'appli mobile Lome+ — v1
+# API de l'appli mobile Cotonou+ — v1
 
 L'appli et le site partagent **la même base, les mêmes règles et le même backoffice**.
 Une annonce publiée depuis l'appli arrive dans la file de modération de l'admin du site,
@@ -62,7 +62,7 @@ Une annonce en attente ou bloquée renvoie **404** à tout autre utilisateur que
 | POST | `/articles/{id}/comments` 🔒 | `content` (3-1000) |
 | PUT/PATCH, DELETE | `/comments/{id}` 🔒 | auteur seulement (l'admin peut supprimer) |
 | POST | `/comments/{id}/report` 🔒 | `reason?` — 409 si déjà signalé |
-| GET | `/messages` 🔒 | conversation avec l'équipe Lome+ (envoyés et reçus) |
+| GET | `/messages` 🔒 | conversation avec l'équipe Cotonou+ (envoyés et reçus) |
 | GET | `/messages/{id}` 🔒 | marque le message comme lu |
 | POST | `/messages` 🔒 | `body, parent_message_id?` → envoyé à l'admin |
 | GET | `/categories` | avec sous-catégories |

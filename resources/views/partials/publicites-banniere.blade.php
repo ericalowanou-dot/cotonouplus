@@ -42,7 +42,7 @@
                         @if($pub->titre)
                             <span class="site-banner-headline">{{ $pub->titre }}</span>
                         @endif
-                        <span class="site-banner-advertiser">Lome+</span>
+                        <span class="site-banner-advertiser">Cotonou+</span>
                     </span>
                 @endif
             </{{ $tag }}>

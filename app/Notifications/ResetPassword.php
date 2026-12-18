@@ -26,7 +26,7 @@ class ResetPassword extends ResetPasswordNotification
         $logoUrl = url('/images/true-logo.png');
 
         return (new MailMessage)
-            ->subject('Réinitialisation de votre mot de passe - Lome+')
+            ->subject('Réinitialisation de votre mot de passe - Cotonou+')
             ->view('emails.reset-password', [
                 'url' => $url,
                 'logoUrl' => $logoUrl,

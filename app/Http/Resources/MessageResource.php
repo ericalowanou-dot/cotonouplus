@@ -20,7 +20,7 @@ class MessageResource extends JsonResource
             'contenu' => $this->body,
             'de_moi' => $me !== null && (int) $me->id === (int) $this->sender_id,
             'expediteur' => $this->whenLoaded('sender', fn () => [
-                'nom' => $sender?->isAdmin() ? 'Équipe Lome+' : $sender?->name,
+                'nom' => $sender?->isAdmin() ? 'Équipe Cotonou+' : $sender?->name,
                 'photo' => $sender?->getProfilPhotoUrl(),
                 'admin' => (bool) $sender?->isAdmin(),
             ]),

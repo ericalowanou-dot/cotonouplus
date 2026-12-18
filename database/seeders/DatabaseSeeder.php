@@ -43,8 +43,8 @@ class DatabaseSeeder extends Seeder
                 'photo_profil' => null, // Pas d'image par défaut
                 'certifie' => 1,
                 'coins' => 1000,
-                'telephone' => '+22893343666',
-                'whatsapp' => '+22893343666',
+                'telephone' => '+2290193343666',
+                'whatsapp' => '+2290193343666',
             ]
         );
 
@@ -59,8 +59,8 @@ class DatabaseSeeder extends Seeder
                     'photo_profil' => null,
                     'certifie' => $i <= 2 ? 1 : 0, // Les 2 premiers sont certifiés
                     'coins' => rand(100, 500),
-                    'telephone' => '+22893343666',
-                    'whatsapp' => '+22893343666',
+                    'telephone' => '+2290193343666',
+                    'whatsapp' => '+2290193343666',
                 ]
             );
         }

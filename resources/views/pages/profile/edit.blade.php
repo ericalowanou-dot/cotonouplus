@@ -1,6 +1,6 @@
 @extends('layouts.app2')
 
-@section('title', 'Mon profil - Lome+')
+@section('title', 'Mon profil - Cotonou+')
 
 @section('content')
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/css/intlTelInput.css">
@@ -185,7 +185,7 @@
     }
 
     .profile-field .iti--separate-dial-code .phone-input {
-        /* Espace min. pour drapeau + code pays (ex. +228) — évite la superposition */
+        /* Espace min. pour drapeau + code pays (ex. +229) — évite la superposition */
         padding-left: 98px !important;
     }
 
@@ -513,8 +513,8 @@ document.addEventListener('DOMContentLoaded', function () {
     var itiOptions = {
         utilsScript: 'https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/utils.js',
         separateDialCode: true,
-        initialCountry: 'tg',
-        preferredCountries: ['tg', 'fr', 'bj', 'gh', 'ci'],
+        initialCountry: 'bj',
+        preferredCountries: ['bj', 'fr', 'tg', 'ng', 'ci'],
         formatOnDisplay: true,
         dropdownContainer: document.body,
         useFullscreenPopup: false,
@@ -552,6 +552,17 @@ document.addEventListener('DOMContentLoaded', function () {
         return iti;
     }
 
+    // Bénin : numéros à 10 chiffres commençant par 01 (format inconnu d'intl-tel-input 17).
+    function fullNumberOf(iti, input) {
+        if (iti.getSelectedCountryData().iso2 === 'bj') {
+            var digits = input.value.replace(/\D/g, '');
+            if (digits.indexOf('00229') === 0) digits = digits.slice(5);
+            else if (digits.indexOf('229') === 0 && digits.length === 13) digits = digits.slice(3);
+            if (/^01\d{8}$/.test(digits)) return '+229' + digits;
+        }
+        return iti.getNumber() || input.value.trim();
+    }
+
     var phoneInput = document.getElementById('telephone');
     var whatsappInput = document.getElementById('whatsapp');
     var phoneFull = document.getElementById('telephone_full');
@@ -564,10 +575,10 @@ document.addEventListener('DOMContentLoaded', function () {
     if (profileForm) {
         profileForm.addEventListener('submit', function () {
             if (phoneIti && phoneFull) {
-                phoneFull.value = phoneIti.getNumber() || phoneInput.value.trim();
+                phoneFull.value = fullNumberOf(phoneIti, phoneInput);
             }
             if (whatsappIti && whatsappFull) {
-                whatsappFull.value = whatsappIti.getNumber() || whatsappInput.value.trim();
+                whatsappFull.value = fullNumberOf(whatsappIti, whatsappInput);
             }
         });
     }

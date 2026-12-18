@@ -160,10 +160,10 @@ class MaintenanceTest extends TestCase
         $this->assertNotContains('test-recente.jpg', $listed);
 
         // Sans option : rien n'est modifié
-        $this->artisan('lomeplus:photos-orphelines')->assertSuccessful();
+        $this->artisan('cotonouplus:photos-orphelines')->assertSuccessful();
         $this->assertFileExists(public_path($orphan));
 
-        $this->artisan('lomeplus:photos-orphelines --deplacer --force')->assertSuccessful();
+        $this->artisan('cotonouplus:photos-orphelines --deplacer --force')->assertSuccessful();
         $this->assertFileDoesNotExist(public_path($orphan));
         $this->assertFileExists(public_path($used));
         $this->assertFileExists(public_path($recent));
@@ -190,7 +190,7 @@ class MaintenanceTest extends TestCase
             ['key' => 'valide', 'value' => 'x', 'expiration' => time() + 3600],
         ]);
 
-        $this->artisan('lomeplus:nettoyer')->assertSuccessful();
+        $this->artisan('cotonouplus:nettoyer')->assertSuccessful();
 
         $this->assertSame(['invite-recent', 'membre-ancien'], DB::table('sessions')->orderBy('id')->pluck('id')->all());
         $this->assertSame(['valide'], DB::table('cache')->pluck('key')->all());
@@ -249,7 +249,7 @@ class MaintenanceTest extends TestCase
         $admin = User::factory()->create(['role' => 'admin']);
 
         $this->actingAs($admin)->get(route('admin.statistics.index'))->assertOk();
-        $this->assertTrue(cache()->has('lomeplus:maintenance-quotidienne'));
+        $this->assertTrue(cache()->has('cotonouplus:maintenance-quotidienne'));
     }
 
     // ------------------------------------------------------------------

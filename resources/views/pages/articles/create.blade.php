@@ -879,7 +879,7 @@
 
                                 <i class="bi bi-check-circle-fill"></i>
 
-                                <span>Respect des conditions générales de Lome+.</span>
+                                <span>Respect des conditions générales de Cotonou+.</span>
 
                             </div>
 

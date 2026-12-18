@@ -32,7 +32,7 @@
         <meta name="description" content="">
         <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
         <meta name="generator" content="Hugo 0.122.0">
-        <title>lome+</title>
+        <title>cotonou+</title>
         <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/album/">
         <script src="https://cdn.jsdelivr.net/npm/alpinejs@2.8.2/dist/alpine.min.js" defer></script>
         <link href="{{asset('css/bootstrap.min.css')}}" rel="stylesheet">

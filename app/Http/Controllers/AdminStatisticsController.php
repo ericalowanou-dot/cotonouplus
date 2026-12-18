@@ -101,7 +101,7 @@ class AdminStatisticsController extends Controller
             };
         }
 
-        $filename = sprintf('lomeplus-stats-%s-%s-au-%s.csv', $section, $statistics->from->format('Y-m-d'), $statistics->to->format('Y-m-d'));
+        $filename = sprintf('cotonouplus-stats-%s-%s-au-%s.csv', $section, $statistics->from->format('Y-m-d'), $statistics->to->format('Y-m-d'));
 
         $host = $request->getSchemeAndHttpHost();
 

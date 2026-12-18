@@ -33,7 +33,7 @@ class AdminStatisticsDetailController extends Controller
         $detail = (new StatisticsDetails($statistics, $request))->build($type, all: true);
         $host = $request->getSchemeAndHttpHost();
 
-        $filename = sprintf('lomeplus-%s-%s-au-%s.csv', $type, $statistics->from->format('Y-m-d'), $statistics->to->format('Y-m-d'));
+        $filename = sprintf('cotonouplus-%s-%s-au-%s.csv', $type, $statistics->from->format('Y-m-d'), $statistics->to->format('Y-m-d'));
 
         return response()->streamDownload(function () use ($detail, $statistics, $host) {
             $out = fopen('php://output', 'w');

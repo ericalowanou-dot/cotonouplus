@@ -91,7 +91,8 @@ class User extends Authenticatable
     }
 
     /**
-     * Retourne l'URL WhatsApp pour contacter l'utilisateur (Togo +228), ou null si pas de numéro.
+     * Retourne l'URL WhatsApp pour contacter l'utilisateur (Bénin +229), ou null si pas de numéro.
+     * Les numéros béninois ont 10 chiffres et commencent par 01 : le 0 fait partie du numéro.
      */
     public function getWhatsAppUrl(): ?string
     {
@@ -100,10 +101,10 @@ class User extends Authenticatable
             return null;
         }
         $digits = preg_replace('/\D/', '', $phone);
-        if (str_starts_with($digits, '0')) {
-            $digits = '228' . substr($digits, 1);
-        } elseif ($digits && !str_starts_with($digits, '228')) {
-            $digits = '228' . $digits;
+        if (str_starts_with($digits, '00')) {
+            $digits = substr($digits, 2);
+        } elseif ($digits && !str_starts_with($digits, '229')) {
+            $digits = '229' . $digits;
         }
         return strlen($digits) >= 8 ? 'https://wa.me/' . $digits : null;
     }

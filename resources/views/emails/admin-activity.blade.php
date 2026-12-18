@@ -8,7 +8,7 @@
 <body style="margin:0;padding:0;background-color:#f5f5f5;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#333;line-height:1.6;">
     <div style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:8px;overflow:hidden;">
         <div style="background:#FF9900;padding:20px;text-align:center;color:#ffffff;font-size:20px;font-weight:600;">
-            Lome+ · Administration
+            Cotonou+ · Administration
         </div>
         <div style="padding:30px;">
             <h1 style="font-size:20px;margin:0 0 20px 0;color:#333;">{{ $heading }}</h1>
@@ -35,7 +35,7 @@
             </div>
         </div>
         <div style="padding:15px;text-align:center;font-size:12px;color:#999;background:#fafafa;">
-            Notification automatique de Lome+ — {{ now()->format('d/m/Y à H:i') }}
+            Notification automatique de Cotonou+ — {{ now()->format('d/m/Y à H:i') }}
         </div>
     </div>
 </body>

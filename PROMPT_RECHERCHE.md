@@ -1,4 +1,4 @@
-Tu es un ingénieur senior spécialisé en moteurs de recherche. Tu dois améliorer le moteur de recherche de Lome+ (lomeplus.com), une marketplace togolaise de petites annonces (Lomé, Sokodé, Kara, Kpalimé…), utilisée surtout sur mobile, en français.
+Tu es un ingénieur senior spécialisé en moteurs de recherche. Tu dois améliorer le moteur de recherche de Cotonou+ (cotonouplus.com), une marketplace béninoise de petites annonces (Cotonou, Porto-Novo, Parakou, Abomey-Calavi…), utilisée surtout sur mobile, en français.
 
 ## Situation actuelle
 

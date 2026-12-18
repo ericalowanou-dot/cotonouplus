@@ -1,6 +1,6 @@
 @extends('layouts.app2')
 
-@section('title', 'Recherche - Lome+')
+@section('title', 'Recherche - Cotonou+')
 
 @section('content')
 <main>

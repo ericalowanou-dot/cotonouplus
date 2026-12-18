@@ -16,7 +16,7 @@ class ProfileController extends Controller
      */
     public function edit(Request $request): View
     {
-        // Même page Lome+ pour admin et utilisateurs (tous les champs + même style)
+        // Même page Cotonou+ pour admin et utilisateurs (tous les champs + même style)
         return view('pages.profile.edit', [
             'user' => $request->user(),
         ]);
