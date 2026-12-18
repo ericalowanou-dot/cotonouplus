@@ -1,0 +1,222 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Article;
+use App\Services\CoinService;
+use App\Services\InsufficientCoinsException;
+
+class UserController extends Controller
+{
+public function updateAjax(Request $request)
+{
+    $user = auth()->user();
+
+    try {
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'photo' => 'nullable|image|mimes:jpeg,png,jpg,gif,webp|max:2048'
+        ], [
+            'name.required' => 'Le nom est obligatoire.',
+            'name.max' => 'Le nom ne peut pas dépasser 255 caractères.',
+            'photo.image' => 'Le fichier doit être une image.',
+            'photo.mimes' => 'L\'image doit être au format : jpeg, png, jpg, gif ou webp.',
+            'photo.max' => 'L\'image ne doit pas dépasser 2 Mo.',
+        ]);
+    } catch (\Illuminate\Validation\ValidationException $e) {
+        return response()->json([
+            'success' => false,
+            'errors' => $e->errors(),
+            'solutions' => [
+                'Vérifiez que le nom est rempli et ne dépasse pas 255 caractères',
+                'Assurez-vous que l\'image est au bon format (JPG, PNG, GIF, WEBP)',
+                'Vérifiez que l\'image ne dépasse pas 2 Mo'
+            ]
+        ], 422);
+    }
+
+    try {
+        $user->name = $request->name;
+
+        $user->save();
+
+        // Nouvelle photo : l'ancienne n'est effacée qu'une fois la nouvelle enregistrée
+        if ($request->hasFile('photo')) {
+            $user->replaceProfilePhoto($request->file('photo'));
+        }
+
+        return response()->json([
+            'success' => true,
+            'name' => $user->name,
+            'photo' => $user->getProfilPhotoUrl()
+        ]);
+    } catch (\Exception $e) {
+        \Log::error('Erreur lors de la mise à jour du profil: ' . $e->getMessage());
+        return response()->json([
+            'success' => false,
+            'message' => 'Impossible de mettre à jour votre profil pour le moment.',
+            'solutions' => [
+                'Vérifiez votre connexion Internet',
+                'Assurez-vous que l\'image ne dépasse pas 2 Mo',
+                'Réessayez dans quelques instants'
+            ]
+        ], 500);
+    }
+}
+
+public function spendCoinsForBoost(Request $request, Article $article, CoinService $coins)
+{
+    try {
+        $request->validate([
+            'days' => 'required|integer|min:1'
+        ], [
+            'days.required' => 'Le nombre de jours est obligatoire.',
+            'days.integer' => 'Le nombre de jours doit être un nombre entier.',
+            'days.min' => 'Le nombre de jours doit être au moins 1.',
+        ]);
+    } catch (\Illuminate\Validation\ValidationException $e) {
+        return response()->json([
+            'success' => false,
+            'message' => 'Données invalides.',
+            'errors' => $e->errors(),
+            'solutions' => [
+                'Vérifiez que le nombre de jours est un nombre entier positif',
+                'Le nombre de jours doit être au moins 1'
+            ]
+        ], 422);
+    }
+
+    try {
+        $user = auth()->user();
+        if (!$user || $article->user_id !== $user->id) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Vous n\'avez pas l\'autorisation de booster cet article.',
+                'solutions' => [
+                    'Assurez-vous d\'être connecté',
+                    'Vérifiez que vous êtes le propriétaire de cet article'
+                ]
+            ], 403);
+        }
+
+        try {
+            $coins->boostArticle($user, $article, (int) $request->days); // 1 coin = 1 jour
+        } catch (InsufficientCoinsException $e) {
+            return $this->insufficientCoins($e->needed);
+        }
+
+        return response()->json(['success' => true, 'boosted_until' => $article->boosted_until->toDateTimeString(), 'coins' => $user->coins]);
+    } catch (\Exception $e) {
+        \Log::error('Erreur lors du boost de l\'article: ' . $e->getMessage());
+        return response()->json([
+            'success' => false,
+            'message' => 'Impossible de booster l\'article pour le moment.',
+            'solutions' => [
+                'Vérifiez votre connexion Internet',
+                'Réessayez dans quelques instants',
+                'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+            ]
+        ], 500);
+    }
+}
+
+public function spendCoinsForCertification(Request $request, CoinService $coins)
+{
+    try {
+        $request->validate([
+            'days' => 'required|integer|min:1'
+        ], [
+            'days.required' => 'Le nombre de jours est obligatoire.',
+            'days.integer' => 'Le nombre de jours doit être un nombre entier.',
+            'days.min' => 'Le nombre de jours doit être au moins 1.',
+        ]);
+    } catch (\Illuminate\Validation\ValidationException $e) {
+        return response()->json([
+            'success' => false,
+            'message' => 'Données invalides.',
+            'errors' => $e->errors(),
+            'solutions' => [
+                'Vérifiez que le nombre de jours est un nombre entier positif',
+                'Le nombre de jours doit être au moins 1'
+            ]
+        ], 422);
+    }
+
+    try {
+        $user = auth()->user();
+        if (!$user) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Vous devez être connecté pour obtenir la certification.',
+                'solutions' => [
+                    'Connectez-vous à votre compte',
+                    'Créez un compte si vous n\'en avez pas encore'
+                ]
+            ], 403);
+        }
+
+        try {
+            $coins->certify($user, (int) $request->days); // 1 coin = 1 jour
+        } catch (InsufficientCoinsException $e) {
+            return $this->insufficientCoins($e->needed);
+        }
+
+        return response()->json(['success' => true, 'certifie_until' => optional($user->certifie_until)->toDateTimeString(), 'coins' => $user->coins]);
+    } catch (\Exception $e) {
+        \Log::error('Erreur lors de la certification: ' . $e->getMessage());
+        return response()->json([
+            'success' => false,
+            'message' => 'Impossible d\'obtenir la certification pour le moment.',
+            'solutions' => [
+                'Vérifiez votre connexion Internet',
+                'Réessayez dans quelques instants',
+                'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+            ]
+        ], 500);
+    }
+}
+
+private function insufficientCoins(int $cost)
+{
+    return response()->json([
+        'success' => false,
+        'message' => 'Solde de coins insuffisant.',
+        'solutions' => [
+            'Vous avez besoin de ' . $cost . ' coins pour ' . $cost . ' jour(s)',
+            'Achetez plus de coins pour continuer',
+            'Contactez-nous pour obtenir des coins : lomeplus80@gmail.com'
+        ]
+    ], 400);
+}
+
+public function myArticles()
+{
+    $user = auth()->user();
+    if (!$user) {
+        return response()->json([], 401);
+    }
+    $articles = Article::where('user_id', $user->id)
+        ->where('status', 'approved')
+        ->orderBy('created_at', 'desc')
+        ->get(['id','titre']);
+
+    return response()->json($articles);
+}
+
+public function getUserInfo()
+{
+    $user = auth()->user();
+    if (!$user) {
+        return response()->json([], 401);
+    }
+    
+    return response()->json([
+        'coins' => $user->coins ?? 0,
+        'certifie_until' => $user->certifie_until ? $user->certifie_until->toDateTimeString() : null,
+        'certifie' => $user->certifie ?? 0
+    ]);
+}
+
+
+}
