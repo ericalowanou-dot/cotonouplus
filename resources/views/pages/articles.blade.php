@@ -827,9 +827,9 @@
     </script>
 
     @if($articles->isEmpty())
-    <!-- Masquer les boutons flottants quand aucun résultat -->
+    <!-- Masquer les flèches quand aucun résultat (le bouton « Publier une annonce » reste visible) -->
     <style>
-        .gauche, .droite, #megaphone-button {
+        .gauche, .droite {
             display: none !important;
         }
     </style>

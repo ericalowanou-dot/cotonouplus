@@ -591,6 +591,8 @@
         function isNearFooter() {
             const footer = document.querySelector('footer');
             if (!footer) return false;
+            // Page courte (peu d'annonces) : le footer est proche dès l'arrivée, garder le bouton en haut de page
+            if (window.scrollY < 80) return false;
             return footer.getBoundingClientRect().top < window.innerHeight + 100;
         }
 
