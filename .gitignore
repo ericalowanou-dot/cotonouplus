@@ -21,27 +21,16 @@ yarn-error.log
 /storage/framework/sessions/*
 /storage/framework/testing/*
 /storage/framework/views/*.php
-/public/build
 .phpunit.cache
 
 # --- FICHIERS SENSIBLES ET UPLOADS ---
 # Fichiers de configuration sensibles
 *.env.local
 *.env.*.local
-config/database.php
-config/mail.php
 
 # Fichiers uploadés par les utilisateurs
-/public/advertisements/*
-/public/articles/*
-/public/users/profil/*
-/public/images/*
-/public/publicites/*
 
 # Dossiers de build et assets compilés
-/public/build*
-/public/js*
-/public/images*
 
 # Scripts promo / icônes versionnés (hors /public/js* et /public/images* ignorés)
 !/public/assets/
