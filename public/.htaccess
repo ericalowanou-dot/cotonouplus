@@ -3,8 +3,18 @@
     RewriteEngine On
     RewriteBase /
 
-    # Si fichier ou dossier n'existe pas → redirige vers index.php
+    # Transmet le jeton de l'API mobile (Authorization: Bearer ...) à PHP
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Fichiers de travail à ne pas exposer en ligne
+    RewriteRule ^(test-email\.php|css\.zip)$ - [F,L]
+
+    # Tout ce qui n'est pas un fichier existant → index.php.
+    # Pas d'exception pour les dossiers : /categories est une page du site
+    # et aussi un dossier de public/ (d'où DirectorySlash et AllowNoSlash).
+    DirectorySlash Off
+    RewriteOptions AllowNoSlash
     RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^ index.php [L]
 </IfModule>

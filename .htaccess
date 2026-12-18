@@ -1,0 +1,7 @@
+# Utilisé seulement si le domaine pointe sur la racine du projet et non sur /public.
+# Tout passe par /public : .env, vendor, storage, etc. restent inaccessibles.
+# Volontairement sans <IfModule> : sans mod_rewrite, mieux vaut une erreur
+# qu'un .env téléchargeable.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
