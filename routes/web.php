@@ -263,19 +263,19 @@ Route::prefix('admin')->middleware(['auth', 'admin'])->name('admin.')->group(fun
 
     // Gestion des sous-catégories (admin)
     Route::get('/souscategories', [SousCategorieController::class, 'index'])->name('souscategories.index');
-    Route::get('/souscategories/{sousCategorie}/edit', [SousCategorieController::class, 'edit'])->name('souscategories.edit');
     Route::post('/souscategories', [SousCategorieController::class, 'store'])->name('souscategories.store');
     Route::put('/souscategories/{sousCategorie}', [SousCategorieController::class, 'update'])->name('souscategories.update');
     Route::delete('/souscategories/{sousCategorie}', [SousCategorieController::class, 'destroy'])->name('souscategories.destroy');
 
-    // Gestion des publicités (admin)
-    Route::get('/publicites', [AdminController::class, 'publicites'])->name('publicites.index');
-    Route::get('/publicites/create', [AdminController::class, 'createPublicite'])->name('publicites.create');
-    Route::post('/publicites', [AdminController::class, 'storePublicite'])->name('publicites.store');
-    Route::get('/publicites/{publicite}/edit', [AdminController::class, 'editPublicite'])->name('publicites.edit');
-    Route::put('/publicites/{publicite}', [AdminController::class, 'updatePublicite'])->name('publicites.update');
-    Route::delete('/publicites/{publicite}', [AdminController::class, 'deletePublicite'])->name('publicites.delete');
-    Route::post('/publicites/{publicite}/toggle', [AdminController::class, 'togglePublicite'])->name('publicites.toggle');
-    Route::get('/publicites/test', [AdminController::class, 'testPublicites'])->name('publicites.test');
+    // Gestion des publicités (admin).
+    // Adresse en /spotlight : l'hébergeur (LWS) répond 404 à toute URL contenant « publicite ».
+    Route::get('/spotlight', [AdminController::class, 'publicites'])->name('publicites.index');
+    Route::get('/spotlight/create', [AdminController::class, 'createPublicite'])->name('publicites.create');
+    Route::post('/spotlight', [AdminController::class, 'storePublicite'])->name('publicites.store');
+    Route::get('/spotlight/{publicite}/edit', [AdminController::class, 'editPublicite'])->name('publicites.edit');
+    Route::put('/spotlight/{publicite}', [AdminController::class, 'updatePublicite'])->name('publicites.update');
+    Route::delete('/spotlight/{publicite}', [AdminController::class, 'deletePublicite'])->name('publicites.delete');
+    Route::post('/spotlight/{publicite}/toggle', [AdminController::class, 'togglePublicite'])->name('publicites.toggle');
+    Route::get('/spotlight/test', [AdminController::class, 'testPublicites'])->name('publicites.test');
 });
 

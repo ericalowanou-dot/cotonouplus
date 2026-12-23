@@ -180,7 +180,10 @@ class Publicite extends Model
             $candidates[] = 'media/spotlight/' . substr($path, strlen('advertisements/'));
         }
 
-        $candidates[] = $path;
+        // « publicites/ » en dernier recours : l'hébergeur bloque les URL contenant ce mot
+        if (! str_starts_with($path, 'publicites/')) {
+            $candidates[] = $path;
+        }
         $candidates[] = 'media/spotlight/' . basename($path);
         $candidates[] = 'advertisements/' . basename($path);
         $candidates[] = 'publicites/' . basename($path);
