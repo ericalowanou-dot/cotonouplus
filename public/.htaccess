@@ -3,6 +3,9 @@
     RewriteEngine On
     RewriteBase /
 
+    # Dossiers de photos : jamais de page web ni de script, même déposé avant le correctif
+    RewriteRule ^(articles|users|categories|souscategories|media|publicites|advertisements|uploads|storage)/.*\.(php[0-9]*|pht|phtml|phar|phps|s?html?|xhtml|xht|xml|js|cgi|pl|py|sh)$ - [F,L,NC]
+
     # Transmet le jeton de l'API mobile (Authorization: Bearer ...) à PHP
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
