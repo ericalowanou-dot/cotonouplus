@@ -742,5 +742,7 @@
 
         @include('partials.promo-modal')
 
+    {{-- Photos d'iPhone (HEIC) converties en JPG avant l'envoi --}}
+    <script src="{{ asset('assets/heic/heic-upload.js') }}"></script>
 </body>
 </html>
