@@ -40,20 +40,8 @@
                 <h3 class="footer-title">Contact</h3>
                 <div class="footer-contact">
                     <div class="contact-item">
-                        <i class="bi bi-envelope"></i>
-                        <a href="mailto:lomeplus80@gmail.com">lomeplus80@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="bi bi-telephone"></i>
-                        <a href="tel:+22892088853">+228 92 08 88 53</a>
-                    </div>
-                    <div class="contact-item">
                         <i class="bi bi-whatsapp"></i>
-                        <a href="https://wa.me/22892088853" target="_blank">92 08 88 53</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="bi bi-geo-alt"></i>
-                        <span>Lomé Agoe assiyeye</span>
+                        <a href="https://wa.me/22892088853" target="_blank">+228 92 08 88 53</a>
                     </div>
                 </div>
             </div>

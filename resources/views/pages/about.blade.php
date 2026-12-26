@@ -141,32 +141,11 @@
             <p class="section-text">Une question ? Un problème ? Nous sommes là pour vous aider !</p>
             <div class="contact-grid">
                 <div class="contact-item">
-                    <div class="contact-icon about-icon about-icon--blue">
-                        <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-                    </div>
-                    <h4 class="contact-label">Email</h4>
-                    <a href="mailto:lomeplus80@gmail.com" class="contact-value">lomeplus80@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon about-icon about-icon--orange">
-                        <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-                    </div>
-                    <h4 class="contact-label">Téléphone</h4>
-                    <a href="tel:+22892088853" class="contact-value">+228 92 08 88 53</a>
-                </div>
-                <div class="contact-item">
                     <div class="contact-icon about-icon about-icon--whatsapp">
                         <i class="bi bi-whatsapp" aria-hidden="true"></i>
                     </div>
                     <h4 class="contact-label">WhatsApp</h4>
-                    <a href="https://wa.me/22892088853" target="_blank" class="contact-value">92 08 88 53</a>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon about-icon about-icon--red">
-                        <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
-                    </div>
-                    <h4 class="contact-label">Adresse</h4>
-                    <p class="contact-value">Lomé Agoe assiyeye</p>
+                    <a href="https://wa.me/22892088853" target="_blank" class="contact-value">+228 92 08 88 53</a>
                 </div>
             </div>
         </section>
@@ -462,12 +441,12 @@
     /* Contact Section */
     .contact-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 25px;
+        grid-template-columns: minmax(0, 320px);
+        justify-content: center;
         margin-top: 30px;
     }
 
-    .contact-item {
+    .contact-grid .contact-item {
         text-align: center;
         padding: 25px;
         background: #f8f9fa;
@@ -475,7 +454,18 @@
         transition: all 0.3s ease;
     }
 
-    .contact-item:hover {
+    /* Le pied de page aligne aussi ses .contact-item en ligne */
+    .contact-grid .contact-item {
+        flex-direction: column;
+        justify-content: center;
+        gap: 0;
+    }
+
+    .contact-grid .contact-value {
+        white-space: nowrap;
+    }
+
+    .contact-grid .contact-item:hover {
         transform: translateY(-5px);
         box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
         background: white;
@@ -626,10 +616,6 @@
             font-size: 2.5rem;
         }
 
-        .contact-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
         .cta-buttons {
             flex-direction: column;
         }
@@ -638,12 +624,6 @@
         .btn-cta-secondary {
             width: 100%;
             justify-content: center;
-        }
-    }
-
-    @media (max-width: 480px) {
-        .contact-grid {
-            grid-template-columns: 1fr;
         }
     }
 </style>
