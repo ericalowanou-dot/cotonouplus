@@ -145,7 +145,7 @@
                         <i class="bi bi-whatsapp" aria-hidden="true"></i>
                     </div>
                     <h4 class="contact-label">WhatsApp</h4>
-                    <a href="https://wa.me/22892088853" target="_blank" class="contact-value">+228 92 08 88 53</a>
+                    <a href="https://wa.me/905075141760" target="_blank" class="contact-value">+90 507 514 17 60</a>
                 </div>
             </div>
         </section>

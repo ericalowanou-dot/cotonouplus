@@ -27,9 +27,6 @@
             <div class="footer-column">
                 <h3 class="footer-title">Support</h3>
                 <ul class="footer-links">
-                    {{-- <li><a href="mailto:lomeplus80@gmail.com">Contact</a></li> --}}
-                    {{-- <li><a href="tel:+22892088853">Appeler</a></li> --}}
-                    {{-- <li><a href="https://wa.me/22892088853" target="_blank">WhatsApp</a></li> --}}
                     <li><a href="/mentions-legales">Mentions légales</a></li>
                     <li><a href="/conditions">Conditions d'utilisation</a></li>
                 </ul>
@@ -41,7 +38,7 @@
                 <div class="footer-contact">
                     <div class="contact-item">
                         <i class="bi bi-whatsapp"></i>
-                        <a href="https://wa.me/22892088853" target="_blank">+228 92 08 88 53</a>
+                        <a href="https://wa.me/905075141760" target="_blank">+90 507 514 17 60</a>
                     </div>
                 </div>
             </div>
@@ -50,19 +47,7 @@
         <!-- Section infos légales -->
         <div class="footer-legal">
             <div class="footer-social">
-                <a href="https://www.facebook.com/share/18TxYF2WDD/?mibextid=wwXIfr" target="_blank" class="social-link facebook" title="Facebook">
-                    <i class="bi bi-facebook"></i>
-                </a>
-                <a href="https://www.instagram.com/lomep.lus?igsh=MTM5b3F6MTVnbjN0cA%3D%3D&utm_source=qr" target="_blank" class="social-link instagram" title="Instagram">
-                    <i class="bi bi-instagram"></i>
-                </a>
-                <a href="https://youtube.com/@lomeplus?si=fp8VI3itFRGLHXy9" target="_blank" class="social-link youtube" title="YouTube">
-                    <i class="bi bi-youtube"></i>
-                </a>
-                <a href="https://www.tiktok.com/@lomeplus?_r=1&_t=ZS-91npd7hjNXI" target="_blank" class="social-link tiktok" title="TikTok">
-                    <i class="bi bi-tiktok"></i>
-                </a>
-                <a href="https://whatsapp.com/channel/0029VatlBs06GcG5owxIlF0T" target="_blank" class="social-link whatsapp" title="WhatsApp">
+                <a href="https://wa.me/905075141760" target="_blank" class="social-link whatsapp" title="WhatsApp">
                     <i class="bi bi-whatsapp"></i>
                 </a>
             </div>
@@ -162,22 +147,6 @@
     .social-link:hover {
         transform: translateY(-3px);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    }
-
-    .social-link.facebook:hover {
-        background: #1877f2;
-    }
-
-    .social-link.instagram:hover {
-        background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-    }
-
-    .social-link.youtube:hover {
-        background: #ff0000;
-    }
-
-    .social-link.tiktok:hover {
-        background: #000000;
     }
 
     .social-link.whatsapp:hover {
