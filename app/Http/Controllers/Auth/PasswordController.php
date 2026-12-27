@@ -54,7 +54,7 @@ class PasswordController extends Controller
                 ->with('error_solutions', [
                     'Vérifiez votre connexion Internet',
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+                    'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60'
                 ]);
         }
     }

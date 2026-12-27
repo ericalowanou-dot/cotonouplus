@@ -70,7 +70,7 @@ class MessageController extends Controller
             return back()
                 ->with('error', 'Impossible de trouver l\'administrateur.')
                 ->with('error_solutions', [
-                    'Contactez-nous directement par email : lomeplus80@gmail.com',
+                    'Contactez-nous directement sur WhatsApp : +90 507 514 17 60',
                     'Essayez de rafraîchir la page et réessayez',
                     'Vérifiez votre connexion Internet'
                 ])
@@ -82,7 +82,7 @@ class MessageController extends Controller
                 ->with('error_solutions', [
                     'Vérifiez votre connexion Internet',
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous par email : lomeplus80@gmail.com'
+                    'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60'
                 ])
                 ->withInput();
         }

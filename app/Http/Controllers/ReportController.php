@@ -59,7 +59,7 @@ class ReportController extends Controller
                 'solutions' => [
                     'Vérifiez votre connexion Internet',
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous directement : lomeplus80@gmail.com'
+                    'Si le problème persiste, contactez-nous directement sur WhatsApp : +90 507 514 17 60'
                 ]
             ], 500);
         }

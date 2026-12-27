@@ -60,7 +60,7 @@ class MessageController extends Controller
         try {
             $message = $messages->sendToSupport($request->user(), $data['body'], $parent);
         } catch (NoSupportAdminException) {
-            return response()->json(['message' => 'Le support est momentanément indisponible. Écrivez-nous à lomeplus80@gmail.com.'], 503);
+            return response()->json(['message' => 'Le support est momentanément indisponible. Écrivez-nous sur WhatsApp au +90 507 514 17 60.'], 503);
         }
 
         return (new MessageResource($message->load('sender')))->response()->setStatusCode(201);

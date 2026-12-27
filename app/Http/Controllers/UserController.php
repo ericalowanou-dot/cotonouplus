@@ -115,7 +115,7 @@ public function spendCoinsForBoost(Request $request, Article $article, CoinServi
             'solutions' => [
                 'Vérifiez votre connexion Internet',
                 'Réessayez dans quelques instants',
-                'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+                'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60'
             ]
         ], 500);
     }
@@ -171,7 +171,7 @@ public function spendCoinsForCertification(Request $request, CoinService $coins)
             'solutions' => [
                 'Vérifiez votre connexion Internet',
                 'Réessayez dans quelques instants',
-                'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+                'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60'
             ]
         ], 500);
     }
@@ -185,7 +185,7 @@ private function insufficientCoins(int $cost)
         'solutions' => [
             'Vous avez besoin de ' . $cost . ' coins pour ' . $cost . ' jour(s)',
             'Achetez plus de coins pour continuer',
-            'Contactez-nous pour obtenir des coins : lomeplus80@gmail.com'
+            'Contactez-nous sur WhatsApp pour obtenir des coins : +90 507 514 17 60'
         ]
     ], 400);
 }

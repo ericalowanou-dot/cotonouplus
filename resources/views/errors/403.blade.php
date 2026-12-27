@@ -18,7 +18,7 @@
             <h3>Que pouvez-vous faire ?</h3>
             <ul>
                 <li><i class="bi bi-check-circle"></i> <strong>Vérifiez votre compte</strong> - Assurez-vous d'être connecté avec le bon compte</li>
-                <li><i class="bi bi-check-circle"></i> <strong>Contactez l'administrateur</strong> - Si vous pensez avoir besoin d'accès, <a href="mailto:lomeplus80@gmail.com">contactez-nous</a></li>
+                <li><i class="bi bi-check-circle"></i> <strong>Contactez l'administrateur</strong> - Si vous pensez avoir besoin d'accès, <a href="https://wa.me/905075141760" target="_blank" rel="noopener">contactez-nous sur WhatsApp</a></li>
                 <li><i class="bi bi-check-circle"></i> <strong>Retournez à l'accueil</strong> - Accédez aux pages publiques disponibles</li>
                 <li><i class="bi bi-check-circle"></i> <strong>Vérifiez vos permissions</strong> - Certaines fonctionnalités nécessitent un compte vérifié</li>
             </ul>

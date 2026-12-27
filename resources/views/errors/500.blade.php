@@ -21,7 +21,7 @@
                 <li><i class="bi bi-check-circle"></i> <strong>Attendre quelques instants</strong> - Le problème peut être temporaire</li>
                 <li><i class="bi bi-check-circle"></i> <strong>Réessayer plus tard</strong> - Notre équipe travaille à résoudre le problème</li>
                 <li><i class="bi bi-check-circle"></i> <strong>Vérifier votre connexion</strong> - Assurez-vous d'avoir une connexion Internet stable</li>
-                <li><i class="bi bi-check-circle"></i> <strong>Nous contacter</strong> - Si le problème persiste, <a href="mailto:lomeplus80@gmail.com">contactez-nous</a></li>
+                <li><i class="bi bi-check-circle"></i> <strong>Nous contacter</strong> - Si le problème persiste, <a href="https://wa.me/905075141760" target="_blank" rel="noopener">contactez-nous sur WhatsApp</a></li>
             </ul>
         </div>
 

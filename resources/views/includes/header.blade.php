@@ -118,7 +118,7 @@
 
          <!-- <button style="background: none; border: none; cursor: pointer; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); ">
 
-            <a href="https://whatsapp.com/channel/0029VatlBs06GcG5owxIlF0T" target="_blank" class="icon-button">
+            <a href="https://wa.me/905075141760" target="_blank" class="icon-button">
 
                 <img src="{{ asset('images/whatsapp_icon.png') }}" alt="WhatsApp" style="width: 27px; height: 27px;">
 

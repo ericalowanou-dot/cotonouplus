@@ -95,7 +95,7 @@ class ProfileController extends Controller
                 ->with('error', 'Impossible de supprimer votre compte pour le moment.')
                 ->with('error_solutions', [
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous : lomeplus80@gmail.com'
+                    'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60'
                 ]);
         }
     }

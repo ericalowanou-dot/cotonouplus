@@ -45,7 +45,7 @@ class NewPasswordController extends Controller
                 ->withErrors(['email' => 'Ce compte a été bloqué. Vous ne pouvez pas réinitialiser votre mot de passe.'])
                 ->with('error_solutions', [
                     'Votre compte a été suspendu',
-                    'Contactez-nous à : lomeplus80@gmail.com',
+                    'Contactez-nous sur WhatsApp : +90 507 514 17 60',
                     'Vous devez d\'abord débloquer votre compte'
                 ]);
         }
@@ -82,7 +82,7 @@ class NewPasswordController extends Controller
                 ->withErrors(['email' => 'Ce compte a été bloqué. Vous ne pouvez pas réinitialiser votre mot de passe.'])
                 ->with('error_solutions', [
                     'Votre compte a été suspendu',
-                    'Contactez-nous à : lomeplus80@gmail.com',
+                    'Contactez-nous sur WhatsApp : +90 507 514 17 60',
                     'Vous devez d\'abord débloquer votre compte'
                 ]);
         }

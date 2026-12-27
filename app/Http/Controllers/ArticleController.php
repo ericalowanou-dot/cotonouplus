@@ -360,7 +360,7 @@ class ArticleController extends Controller
             'Vérifiez que les images sont au format JPG, PNG ou WEBP',
             'Réduisez la taille des images si nécessaire',
             'Réessayez dans quelques instants',
-            'Si le problème persiste, contactez-nous : lomeplus80@gmail.com',
+            'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60',
         ];
 
         if ($wantsJson) {
@@ -389,7 +389,7 @@ class ArticleController extends Controller
                 ->with('error', 'Impossible de supprimer l\'article pour le moment.')
                 ->with('error_solutions', [
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous : lomeplus80@gmail.com',
+                    'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60',
                 ]);
         }
     }
@@ -436,7 +436,7 @@ class ArticleController extends Controller
                 ->with('error_solutions', [
                     'Vérifiez que l\'utilisateur de destination existe',
                     'Réessayez dans quelques instants',
-                    'Si le problème persiste, contactez-nous : lomeplus80@gmail.com',
+                    'Si le problème persiste, contactez-nous sur WhatsApp : +90 507 514 17 60',
                 ])
                 ->withInput();
         }
